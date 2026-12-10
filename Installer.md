@@ -2,7 +2,7 @@
 
 Builds a VivienneOS USB stick from the official Debian 13 Live GNOME ISO. The boot menu, the `user` and `admin` accounts, the desktop and apps, and the branding are all built into the system image, so the stick is ready when the installer finishes. Nothing needs setting up on first boot.
 
-The installer downloads Debian itself and checks it against Debian's published checksums. Nothing from an existing stick or backup image is used.
+The installer downloads Debian itself and checks it against Debian's published checksums, after checking Debian's signature on them. Nothing from an existing stick or backup image is used.
 
 **It erases the whole target disk.** Before writing anything it shows you the disk and waits for you to type its name, and it only accepts USB and SD disks unless you tell it otherwise.
 
@@ -11,10 +11,10 @@ The installer downloads Debian itself and checks it against Debian's published c
 You need a 64-bit x86 Linux PC with Node.js 24 or newer, about 25 GB of free space, an internet connection, and a USB stick of 32 GB or more. Section 1 has the details.
 
 1. Plug in the stick and run `lsblk -d -o NAME,SIZE,TRAN,MODEL,SERIAL`. The stick is the `usb` disk of the stick's size, for example `sdb`. Section 2 has a safer way to find it.
-2. Run the installer with `/dev/` and that name:
+2. Run the installer with `/dev/` + that name (e.g. `/dev/sdb` if the device is `sdb`):
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/seanpmaxwell/VivienneOS-Installer/main/install.sh | bash -s -- /dev/<sdX>
+   curl -fsSL https://raw.githubusercontent.com/VivienneOS/Installer/main/install.sh | bash -s -- /dev/<sdX>
    ```
 
 3. It asks for your `sudo` password, checks your PC and the stick, then shows the stick and asks you to type its name. The build takes 30–60 minutes.
@@ -48,7 +48,7 @@ It downloads from Debian (`cdimage.debian.org`, `deb.debian.org`, `security.debi
 `install.sh` downloads the installer from GitHub into a hidden temporary folder, installs its npm dependencies there, runs it, and deletes the folder afterwards, also if it fails or you stop it with Ctrl+C. Find the stick's name first (section 2), then:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/seanpmaxwell/VivienneOS-Installer/main/install.sh | bash -s -- /dev/sdX
+curl -fsSL https://raw.githubusercontent.com/VivienneOS/Installer/main/install.sh | bash -s -- /dev/sdX
 ```
 
 Everything after `--` goes to the installer, so it takes the same options as in section 3, e.g. `--config my-settings.json` or `--check-config`. It runs in the folder you're in, so relative paths work and the build folder is `./work` there. It uses `sudo` only for building, and reads your answers from the terminal even though the script itself comes through the pipe. `bash <(curl -fsSL …/install.sh) /dev/sdX` works too.
@@ -58,8 +58,8 @@ Everything after `--` goes to the installer, so it takes the same options as in 
 Once:
 
 ```bash
-git clone https://github.com/seanpmaxwell/VivienneOS-Installer.git
-cd VivienneOS-Installer
+git clone https://github.com/VivienneOS/Installer.git
+cd Installer
 npm ci
 ```
 
