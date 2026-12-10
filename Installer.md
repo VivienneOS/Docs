@@ -134,6 +134,7 @@ Each build starts again from Debian's ISO, so changes go in these files, not on 
 | Firewall | `firewall` in `vivienneos.json` |
 | Stick partition sizes | `partitions` in `vivienneos.json` |
 | GNOME defaults: extensions, accent colour, window buttons, pinned apps, keyboard layouts, Ctrl+Alt+T, Ptyxis profile | `assets/dconf/00-vivienneos` and `assets/dconf/10-vivienneos-look` |
+| How Ptyxis shows as "Terminal" (name, icon) | `assets/terminal/vivienneos-terminal-launcher` |
 | Login screen logo | `assets/branding/vivienneos-logo.png` |
 | Wallpaper, account pictures | `assets/branding/` (keep the file names, or change the paths in `vivienneos.json`) |
 | Update scripts on the stick | `assets/scripts/` (`routine-update`, `kernel-update`, `check-boot-image`) |
@@ -189,7 +190,7 @@ The rules:
 | `boot_menu` | `timeout` in seconds, `default` (an entry's `id`), `gfxmode`, `common_options` (added to every entry), `private_options` (added to every read-only entry), `entries`, and `firmware_settings` (a "Firmware settings" item under Advanced options) |
 | `nvidia_off_service` | A service that powers down an NVIDIA card when the boot entry blocks `nouveau`, as "Discrete GPU off" does |
 | `firewall` | `enabled`, `incoming` and `outgoing` (`allow`, `deny` or `reject`), and `allow_in` rules (`proto`, `to`, `port`, `comment`). Needs `ufw` in `packages.install` |
-| `desktop` | `dconf_defaults` (GNOME default files), `wallpaper` and `login_logo` (PNGs, or `null`), `terminal` (`ptyxis` or `null`), and `files_addon` ("Open in Ptyxis" and "New Empty File" in the Files right-click menu; needs Ptyxis and `python3-nautilus`) |
+| `desktop` | `dconf_defaults` (GNOME default files), `wallpaper` and `login_logo` (PNGs, or `null`), `terminal` (`ptyxis` or `null`; `ptyxis` makes it the default terminal and shows it as "Terminal" with the classic terminal icon), and `files_addon` ("Open in Terminal" and "New Empty File" in the Files right-click menu; needs Ptyxis and `python3-nautilus`) |
 | `overlay_dir` | A folder copied over the system's `/`. Its files become root-owned |
 | `post_install_script` | A script run as root inside the new system after everything else, with internet. Don't install or remove kernels in it |
 | `partitions` | `efi_size`, `live_size`, `persistence_size` (`null` uses the rest of the stick) and `image_size` for `--image`, written like `"512M"` or `"16G"` |

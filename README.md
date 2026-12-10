@@ -1,4 +1,16 @@
-## Why VivienneOS
+# VivienneOS
+
+## Contents
+
+- [Statement of Purpose](#statement-of-purpose)
+- [Installer](Installer.md)
+- [VivienneOS vs Debian-Live](ViviennOS-vs-Debian-Live.md)
+- [Troubleshooting](troubleshooting/)
+  - [Fingerprint Reader](troubleshooting/fingerprint-reader-fix/readme.md)
+
+## Statement of Purpose
+
+### Why VivienneOS
 
 I love the stability and snappiness of Debian Live, but plain Debian Live is a throwaway demo session. VivienneOS turns the same stick into a personal computer you can carry, update safely, and use as your daily.
 
@@ -10,7 +22,7 @@ I love the stability and snappiness of Debian Live, but plain Debian Live is a t
 
 The full list of changes is in "What's different from Debian Live" near the end.
 
-## Why is VivienneOS using debian-live?
+### Why is VivienneOS using debian-live?
 
 #### Live with persistence has a few real advantages:
 

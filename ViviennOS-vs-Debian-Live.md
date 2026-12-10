@@ -27,10 +27,10 @@ With the default settings, a VivienneOS stick differs from the Debian 13 Live GN
 
 - Desktop icons (Desktop Icons NG), an Applications menu at the top left, and the Extensions app.
 - Secrets (password manager), GNOME Tweaks, and Flatpak with Flathub in GNOME Software. VLC comes installed from Flathub.
-- Ptyxis is the default terminal instead of GNOME Terminal, which stays installed. It opens with Ctrl+Alt+T, with a "Vivienne" profile (Campbell colours, dark style).
-- In Files, right-clicking adds "Open in Ptyxis" and "New Empty File", and GNOME Terminal's "Open in Terminal" is gone.
+- Ptyxis replaces GNOME Terminal, which is removed. It shows in the dock and app grid as "Terminal" with the classic terminal icon (its About window still says Ptyxis), opens with Ctrl+Alt+T, and has a "Vivienne" profile (Campbell colours, dark style).
+- In Files, right-clicking adds "Open in Terminal" (Ptyxis) and "New Empty File".
 - The keyboard layouts are English (US) first, then Japanese (Anthy).
-- The pinned apps are Firefox, Files, Text Editor, Ptyxis, VLC, Secrets and Software.
+- The pinned apps are Firefox, Files, Text Editor, Terminal, VLC, Secrets and Software.
 
 ### Look:
 
