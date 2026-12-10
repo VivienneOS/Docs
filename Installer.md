@@ -14,7 +14,7 @@ You need a 64-bit x86 Linux PC with Node.js 24 or newer, about 25 GB of free spa
 2. Run the installer with `/dev/` and that name:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/seanpmaxwell/VivienneOS-Installer/main/install.sh | bash -s -- /dev/sdb
+   curl -fsSL https://raw.githubusercontent.com/seanpmaxwell/VivienneOS-Installer/main/install.sh | bash -s -- /dev/<sdX>
    ```
 
 3. It asks for your `sudo` password, checks your PC and the stick, then shows the stick and asks you to type its name. The build takes 30–60 minutes.
