@@ -20,7 +20,7 @@ I love the stability and snappiness of Debian Live, but plain Debian Live is a t
 - **It boots well on real PCs.** Secure Boot works, the menu is readable on 4K screens, and there's an option to turn off the discrete GPU on laptops.
 - **It's friendlier.** The desktop feels closer to Windows, with Flathub apps preinstalled, Ptyxis as the terminal, and the Vivi branding.
 
-The full list of changes is in "What's different from Debian Live" near the end.
+The full list of changes is in [What's different from Debian Live](ViviennOS-vs-Debian-Live.md).
 
 ### Why is VivienneOS using debian-live?
 
